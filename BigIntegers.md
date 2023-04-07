@@ -1,7 +1,7 @@
 # BigIntegers for Delphi
 
 Original document source: [http://rvelthuis.de/programs/bigintegers.html](http://rvelthuis.de/programs/bigintegers.html)  
-The new canonical source for the library: [https://github.com/TurboPack/DelphiBigNumbers](https://github.com/TurboPack/DelphiBigNumbers)
+The new canonical source for the library: [https://github.com/TurboPack/RudysBigNumbers](https://github.com/TurboPack/RudysBigNumbers)
 This library and documentation are originally by [Rudy Velthuis](http://rvelthuis.de).
 
 ## BigIntegers

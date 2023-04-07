@@ -1,7 +1,7 @@
 # BigDecimals for Delphi
 
 Original document source: [http://rvelthuis.de/programs/bigdecimals.html](http://rvelthuis.de/programs/bigdecimals.html)  
-The new canonical source for the library: https://github.com/TurboPack/RudysBigNumbers
+The new canonical source for the library: https://github.com/TurboPack/RudysBigNumbers  
 This library and documentation are originally by [Rudy Velthuis](http://rvelthuis.de).
 
 ## BigDecimals
